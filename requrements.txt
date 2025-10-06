@@ -1,0 +1,11 @@
+# Streamlit: Frontend framework for building interactive web apps
+streamlit==1.26.0
+
+# Transformers: Hugging Face library for pre-trained NLP models
+transformers==4.48.0
+
+# Torch: Required backend for running transformer models
+torch==2.1.0
+
+# Optional: Pandas (if you use datasets or logging)
+pandas==2.1.1
